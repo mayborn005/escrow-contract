@@ -1,7 +1,8 @@
 target/
-.env
 *.wasm
 
 .agents/
 skills-lock.json
 issue.md
+config.bat
+node_modules
